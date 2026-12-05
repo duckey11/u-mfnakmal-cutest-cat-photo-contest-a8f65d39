@@ -268,6 +268,9 @@ def render_scene():
     fill_poly([(694, 300), (724, 140), (574, 215)], FUR_DARK)
     fill_poly([(330, 300), (300, 140), (450, 215)], FUR)
     fill_poly([(694, 300), (724, 140), (574, 215)], FUR)
+    # round the sharp ear tips so the ears read soft, not pointed
+    fill_circle(300, 140, 15, FUR)
+    fill_circle(724, 140, 15, FUR)
     fill_poly([(348, 272), (330, 178), (418, 226)], PINK_INNER)
     fill_poly([(676, 272), (694, 178), (606, 226)], PINK_INNER)
 
